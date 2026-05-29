@@ -1,0 +1,103 @@
+PROJECT STRUCTURE ANALYSIS
+Generated: Thu May 28 15:32:26 SAST 2026
+Location: /Users/ashhendrickse/Desktop/fern-fog-medusa
+
+================================
+    ROOT LEVEL FILES & FOLDERS
+================================
+
+  📄 .npmrc
+  📄 LICENSE
+  📝 README.md
+  📁 apps
+  🔧 concat-files.sh
+  📋 package-lock.json
+  📋 package.json
+  🔧 project-mapper.sh
+  📄 project-structure-20260528_153226.txt
+  📄 seed-current.txt
+  📋 turbo.json
+
+================================
+    PROJECT ROOT OVERVIEW
+================================
+
+Available directories:
+  📁 apps
+
+================================
+    EXPLORING: apps
+================================
+
+└── 📁 apps/
+    └── 📁 backend/
+        ├── 📁 .medusa/
+        │   ├── 📁 client/
+        │   │   ├── 🟨 entry.jsx
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/.medusa/client/entry.jsx
+        │   │   ├── 🎨 index.css
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/.medusa/client/index.css
+        │   │   └── 🌐 index.html
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/.medusa/client/index.html
+        │   └── 📁 types/
+        │       ├── 🟦 index.d.ts
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/.medusa/types/index.d.ts
+        │       ├── 🟦 modules-bindings.d.ts
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/.medusa/types/modules-bindings.d.ts
+        │       └── 🟦 query-entry-points.d.ts
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/.medusa/types/query-entry-points.d.ts
+        ├── 📝 README.md
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/README.md
+        ├── 🟦 instrumentation.ts
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/instrumentation.ts
+        ├── 🟨 jest.config.js
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/jest.config.js
+        ├── 🟦 medusa-config.ts
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/medusa-config.ts
+        ├── 📋 package.json
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/package.json
+        ├── 📁 src/
+        │   ├── 📁 admin/
+        │   │   ├── 📝 README.md
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/admin/README.md
+        │   │   ├── 📁 i18n/
+        │   │   │   ├── 📝 README.md
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/admin/i18n/README.md
+        │   │   │   └── 🟦 index.ts
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/admin/i18n/index.ts
+        │   │   ├── 📋 tsconfig.json
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/admin/tsconfig.json
+        │   │   └── 🟦 vite-env.d.ts
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/admin/vite-env.d.ts
+        │   ├── 📁 api/
+        │   │   ├── 📝 README.md
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/api/README.md
+        │   │   ├── 📁 admin/
+        │   │   │   └── 📁 custom/
+        │   │   │       └── 🟦 route.ts
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/api/admin/custom/route.ts
+        │   │   └── 📁 store/
+        │   │       └── 📁 custom/
+        │   │           └── 🟦 route.ts
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/api/store/custom/route.ts
+        │   ├── 📁 jobs/
+        │   │   └── 📝 README.md
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/jobs/README.md
+        │   ├── 📁 links/
+        │   │   └── 📝 README.md
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/links/README.md
+        │   ├── 📁 migration-scripts/
+        │   │   └── 🟦 initial-data-seed.ts
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/migration-scripts/initial-data-seed.ts
+        │   ├── 📁 modules/
+        │   │   └── 📝 README.md
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/modules/README.md
+        │   ├── 📁 subscribers/
+        │   │   └── 📝 README.md
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/subscribers/README.md
+        │   └── 📁 workflows/
+        │       └── 📝 README.md
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/src/workflows/README.md
+        └── 📋 tsconfig.json
+    Full path: /Users/ashhendrickse/Desktop/fern-fog-medusa/apps/backend/tsconfig.json
+
