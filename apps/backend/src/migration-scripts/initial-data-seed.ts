@@ -40,7 +40,7 @@ const coffees: Coffee[] = [
   {
     title: "Yirgacheffe",
     handle: "yirgacheffe",
-    image: "http://localhost:9000/static/coffeebag-1-1.png",
+    image: `${process.env.MEDUSA_BACKEND_URL ?? "http://localhost:9000"}/static/coffeebag-1-1.png`,
     category: "Single Origin",
     description:
       "From the Gedeo zone of southern Ethiopia, where coffee grows in the shade of the forest it came from. Jasmine, bergamot, stone fruit. Tea-like and bright.",
@@ -50,7 +50,7 @@ const coffees: Coffee[] = [
   {
     title: "Huila",
     handle: "huila",
-    image: "http://localhost:9000/static/coffeebag-1-2.png",
+    image: `${process.env.MEDUSA_BACKEND_URL ?? "http://localhost:9000"}/static/coffeebag-1-2.png`,
     category: "Single Origin",
     description:
       "Grown in the mountains of southern Colombia by smallholders who have farmed these slopes for generations. Red apple, caramel, cocoa. Round and balanced.",
@@ -60,7 +60,7 @@ const coffees: Coffee[] = [
   {
     title: "Old Growth",
     handle: "old-growth",
-    image: "http://localhost:9000/static/coffeebag-1-3.png",
+    image: `${process.env.MEDUSA_BACKEND_URL ?? "http://localhost:9000"}/static/coffeebag-1-3.png`,
     category: "Blends",
     description:
       "Our house blend and the reason a lot of people first find us. Dark chocolate, molasses, toasted walnut. Built for milk, built for mornings.",
@@ -70,7 +70,7 @@ const coffees: Coffee[] = [
   {
     title: "Antigua",
     handle: "antigua",
-    image: "http://localhost:9000/static/coffeebag-1-4.png",
+    image: `${process.env.MEDUSA_BACKEND_URL ?? "http://localhost:9000"}/static/coffeebag-1-4.png`,
     category: "Single Origin",
     description:
       "From the volcanic soils of the Antigua valley in Guatemala. Cocoa nib, brown sugar, orange. Full-bodied and chocolatey with a brightness that keeps it from ever feeling heavy.",
@@ -80,7 +80,7 @@ const coffees: Coffee[] = [
   {
     title: "Marine Layer",
     handle: "marine-layer",
-    image: "http://localhost:9000/static/coffeebag-1-5.png",
+    image: `${process.env.MEDUSA_BACKEND_URL ?? "http://localhost:9000"}/static/coffeebag-1-5.png`,
     category: "Blends",
     description:
       "Our everyday blend, named for the fog that rolls in most mornings. Toffee, almond, soft citrus. Sweet, even, and endlessly drinkable however you brew it.",
@@ -90,7 +90,7 @@ const coffees: Coffee[] = [
   {
     title: "Sidama",
     handle: "sidama",
-    image: "http://localhost:9000/static/coffeebag-1-6.png",
+    image: `${process.env.MEDUSA_BACKEND_URL ?? "http://localhost:9000"}/static/coffeebag-1-6.png`,
     category: "Single Origin",
     description:
       "A natural-process lot from the Sidama region of Ethiopia, dried on raised beds with the fruit still on. Blueberry, cocoa, sweet wine. Wild and berry-forward.",
